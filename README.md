@@ -62,6 +62,33 @@ stick-figure-generator/
 └── utils/
 
 └── image_processor.py # 图像处理核心逻辑
+## 实验结果展示
+
+### 原图
+![原图](docs/demo_original.png)
+
+### 四种风格效果对比
+
+| 铅笔素描 | 轮廓提取 | 线条画 | 卡通简化 |
+|---------|---------|-------|---------|
+| ![素描](docs/demo_sketch.png) | ![轮廓](docs/demo_contour.png) | ![线条](docs/demo_line.png) | ![卡通](docs/demo_cartoon.png) |
+
+### 交互界面展示
+![界面](docs/demo_ui.png)
+
+> 测试图片：青蛙，生成耗时约1-2秒
+
+### 卡通简化强度对比（同一张原图）
+
+| 强度=3| 强度=7| 强度=10|
+|----------|----------|-----------|
+| ![3](docs/cartoon_3.png) | ![7](docs/cartoon_7.png) | ![10](docs/cartoon_10.png) |
+
+### 实验记录
+- 测试图片：人像/风景/动物各3张，四种风格均通过测试
+- 生成耗时：平均1-2秒/张（图片resize至1000px以内）
+- 最佳参数：素描/轮廓/线条 slider=7，卡通 slider=7-10
+
 ## 实验效果
 - 铅笔素描：模拟真实铅笔笔触，有明暗层次
 - 轮廓提取：仅保留物体外轮廓，线条清晰
