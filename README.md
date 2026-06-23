@@ -65,7 +65,7 @@ stick-figure-generator/
 ## 实验结果展示
 
 ### 原图
-![原图](docs/demo_original.png)
+![原图](docs/demo_original.jpg)
 
 ### 四种风格效果对比
 
