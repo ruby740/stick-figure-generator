@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简笔画生成器</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-drafting-compass"></i> 简笔画生成器</h1>
+            <p class="subtitle">数据科学与大数据技术专业大项目 - 基于OpenCV的图像风格转换应用</p>
+            <div class="color-palette">
+                <div class="color-circle color1"></div>
+                <div class="color-circle color2"></div>
+                <div class="color-circle color3"></div>
+                <div class="color-circle color4"></div>
+                <div class="color-circle color5"></div>
+            </div>
+        </header>
+
+        <section class="project-info">
+            <h2><i class="fas fa-info-circle"></i> 项目说明</h2>
+            <p>本项目基于Python+OpenCV实现图片转简笔画功能，支持4种风格调节，符合课程大项目的所有要求。</p>
+            <p><strong>技术栈：</strong> Python + OpenCV + Flask (后端) | HTML5 + CSS3 + JavaScript (前端)</p>
+        </section>
+
+        <div class="main-content">
+            <section class="upload-section">
+                <h2 class="section-title"><i class="fas fa-upload"></i> 上传图片</h2>
+
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <div class="upload-text">点击或拖拽图片到此处</div>
+                    <div class="upload-subtext">支持 JPG、PNG 格式，最大 5MB</div>
+                    <input type="file" id="fileInput" accept="image/*">
+                </div>
+
+                <div class="image-preview" id="imagePreview">
+                    <div style="text-align: center; color: #8a9ba8;">
+                        <i class="fas fa-image" style="font-size: 3rem; margin-bottom: 10px;"></i>
+                        <p>图片预览区域</p>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <div class="control-item">
+                        <label for="styleSelect"><i class="fas fa-paint-brush"></i> 简笔画风格</label>
+                        <select id="styleSelect">
+                            <option value="sketch">铅笔素描</option>
+                            <option value="contour">轮廓提取</option>
+                            <option value="line">线条画</option>
+                            <option value="cartoon">卡通简化</option>
+                        </select>
+                    </div>
+
+                    <div class="control-item">
+                        <label for="intensityRange"><i class="fas fa-sliders-h"></i> 线条强度</label>
+                        <input type="range" id="intensityRange" min="1" max="10" value="5">
+                    </div>
+                </div>
+
+                <button class="btn" id="generateBtn">
+                    <i class="fas fa-magic"></i> 生成简笔画
+                </button>
+
+                <button class="btn btn-reset" id="resetBtn">
+                    <i class="fas fa-redo"></i> 重置
+                </button>
+
+                <div class="loading" id="loadingIndicator">
+                    <div class="spinner"></div>
+                    <p>正在生成简笔画，请稍候...</p>
+                </div>
+            </section>
+
+            <section class="result-section">
+                <h2 class="section-title"><i class="fas fa-image"></i> 生成结果</h2>
+
+                <div class="result-image" id="resultImage">
+                    <div style="text-align: center; color: #8a9ba8;">
+                        <i class="fas fa-drafting-compass" style="font-size: 3rem; margin-bottom: 10px;"></i>
+                        <p>简笔画将在此处显示</p>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <div class="control-item">
+                        <button class="btn" id="downloadBtn" disabled>
+                            <i class="fas fa-download"></i> 下载简笔画
+                        </button>
+                    </div>
+
+                    <div class="control-item">
+                        <button class="btn btn-reset" id="newImageBtn">
+                            <i class="fas fa-plus"></i> 处理新图片
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <p>© 2026 数据科学与大数据技术专业大项目 | 简笔画生成器</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

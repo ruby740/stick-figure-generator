@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+
+# Flask
+instance/
+.webassets-cache
+
+# 项目特定（关键：保留.gitkeep，忽略其他所有上传和结果文件）
+static/uploads/*
+!static/uploads/.gitkeep
+static/results/*
+!static/results/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件 & 日志
+*.log
+logs/  # 如果有日志目录的话
