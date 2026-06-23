@@ -1,12 +1,12 @@
 # 简笔画生成器
 
 ## 项目简介
-基于Python+OpenCV+Flask开发的简笔画生成应用，支持4种风格转换，适合作为数据科学与大数据技术专业的大作业项目。
+基于Python+OpenCV+Flask开发的简笔画生成应用，支持4种风格转换，作为数据科学与大数据技术专业的大作业项目。
 
 ## 技术栈
 - 后端：Python 3.9+, Flask, OpenCV, NumPy
 - 前端：HTML5, CSS3, JavaScript
-- 图像处理：OpenCV传统算法（无深度学习依赖）
+- 图像处理：OpenCV传统算法
 
 ## 功能特性
 1. **四种风格**：铅笔素描、轮廓提取、线条画、卡通简化
@@ -15,8 +15,11 @@
 4. **自动清理**：自动删除过期临时文件，节省存储空间
 
 ## 安装与运行
-1. 克隆项目git clone https://github.com/你的用户名/stick-figure-generator.git
-cd stick-figure-generator
+1. 克隆项目
+    
+   git clone https://github.com/ruby740/stick-figure-generator
+ 
+    cd stick-figure-generator
 2. 创建虚拟环境并安装依赖
 
     python -m venv venv
